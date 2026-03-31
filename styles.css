@@ -1,0 +1,88 @@
+.red-border {
+  border: 2px solid red;
+}
+.green-border {
+  border: 2px solid green;
+}
+
+.valid-icon {
+  color: green;
+  margin-left: 10px;
+}
+.invalid-icon {
+  color: red;
+  margin-left: 10px;
+}
+
+.operator-logo {
+  height: 30px;
+  margin-top: 5px;
+}
+.price-widget {
+  font-family: Arial, sans-serif;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.price-widget label {
+  font-weight: bold;
+}
+
+.price-widget input {
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.price-widget input:focus {
+  border-color: green;
+}
+
+.price-widget input.valid {
+  color: green;
+}
+
+.price-widget input.error {
+  border-color: red;
+}
+
+.price-widget .price-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.price-widget .remove-btn {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.price-widget .remove-btn:hover {
+  background: #d93636;
+}
+
+.price-widget .error-message {
+  color: red;
+  font-size: 14px;
+}
+
+.price-display span {
+    color: green
+}
+
+.error-message span {
+    color: red
+}
